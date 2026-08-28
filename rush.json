@@ -1832,6 +1832,11 @@
       "shouldPublish": false
     },
     {
+      "packageName": "@hcengineering/cybercheck",
+      "projectFolder": "plugins/cybercheck",
+      "shouldPublish": false
+    },
+    {
       "packageName": "@hcengineering/document",
       "projectFolder": "plugins/document",
       "shouldPublish": false
@@ -1844,6 +1849,11 @@
     {
       "packageName": "@hcengineering/document-resources",
       "projectFolder": "plugins/document-resources",
+      "shouldPublish": false
+    },
+    {
+      "packageName": "@hcengineering/model-cybercheck",
+      "projectFolder": "models/cybercheck",
       "shouldPublish": false
     },
     {
