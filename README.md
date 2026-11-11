@@ -1,3 +1,14 @@
+> **CultureReset fork of [hcengineering/platform](https://github.com/hcengineering/platform).** Huly — All-in-One Project Management Platform (alternative to Linear, Jira, Slack, Notion, Motion).
+>
+> - **Why it is here:** Saved for reference.
+> - **Does anything run from it:** No.
+> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
+> - **License:** EPL-2.0, from upstream. For updates and issues, use [upstream](https://github.com/hcengineering/platform).
+>
+> The upstream README follows unchanged.
+
+---
+
 # Huly Platform
 
 [![X (formerly Twitter) Follow](https://img.shields.io/twitter/follow/huly_io?style=for-the-badge)](https://x.com/huly_io)
