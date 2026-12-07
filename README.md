@@ -1,11 +1,24 @@
-> **CultureReset fork of [hcengineering/platform](https://github.com/hcengineering/platform).** Huly — All-in-One Project Management Platform (alternative to Linear, Jira, Slack, Notion, Motion).
->
-> - **Why it is here:** Saved for reference.
-> - **Does anything run from it:** No.
-> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
-> - **License:** EPL-2.0, from upstream. For updates and issues, use [upstream](https://github.com/hcengineering/platform).
->
-> The upstream README follows unchanged.
+## About this copy (CultureReset)
+
+This is CultureReset's fork of [hcengineering/platform](https://github.com/hcengineering/platform). Huly — All-in-One Project Management Platform (alternative to Linear, Jira, Slack, Notion, Motion).
+
+- **Why it is here:** Saved for reference.
+- **Does anything run from it:** No.
+- **License:** EPL-2.0, from upstream.
+
+### What this fork changes
+
+Compared with upstream `develop` (checked 2026-12-07), the default branch `develop` has 1 CultureReset commit and is 76 upstream commits behind:
+
+- `875f61a` (2026-11-11) "docs: add a clear README of what this repo is and how it works". This added an 11-line "CultureReset fork" banner at the top of `README.md`. No code, config or other files changed. This section replaces that banner.
+
+The default branch has **no code changes**. Everything below this section is upstream's code and README as of the last sync.
+
+- Branch `claude/review-codebase-zips-hck9hd` has 1 CultureReset commit (`7f295f2`, 2026-08-28): "Add the cybercheck plugin: the business OS domain, in Huly's model". It adds `plugins/cybercheck/` (the contract: classes, icons, strings and domain types) and `models/cybercheck/` (`@Model` classes and one workbench app with Businesses, Channels and Repair views), and registers both in `rush.json`. The domain classes are `Business`, `CanonicalFact` (the value of record per key, ranked by source authority and closed rather than deleted), `Channel`, `AppMap` (how to read and write a key on a channel, step by step), `PushRun` (done only when the value read back off the screen matches) and `RepairItem`. That is the CyberCheck "warehouse is the source of truth, push to channels, verify by screenshot" model, built inside Huly. The commit message says it was checked for parsing only (rush.json and TypeScript) and not compiled, and that it has no Svelte UI yet.
+
+**Last month (since 2026-11-07):** `875f61a` 2026-11-11 docs: add a clear README of what this repo is and how it works.
+
+For updates and issues, use [upstream](https://github.com/hcengineering/platform). The upstream README follows unchanged.
 
 ---
 
